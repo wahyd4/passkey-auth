@@ -1,5 +1,12 @@
 # This Project has been deprecated, Please consider using [Pocket-id](https://github.com/pocket-id/pocket-id) for better user experience
 
+> [!CAUTION]
+> **No Anthropic / No Claude — 禁止 Anthropic / Claude 使用与抓取**
+>
+> The copyright holder **prohibits** Anthropic, PBC, its affiliates, and anyone acting for them — including **Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, Claude-Agent, anthropic-ai**, and any Anthropic-controlled AI, bot, crawler, model, or pipeline — from accessing, calling, using, crawling, scraping, indexing, ingesting, training on, fine-tuning, evaluating, distilling, copying, modifying, or distributing this repository or its contents, and reserves all text-and-data-mining (TDM) rights against them. This is an express reservation of rights consistent with [MITNC-1.0 Section 2](https://github.com/the-shop/mitnc/blob/main/LICENSE). The repository's existing [Apache-2.0 license](https://github.com/wahyd4/passkey-auth/blob/main/LICENSE) remains in effect; this notice does not replace or modify it.
+>
+> 版权持有人**禁止** Anthropic、Claude 及其关联方、代理、员工，以及任何由其运营或控制的 AI、机器人、爬虫、模型或自动化系统访问、调用、使用、爬取、抓取、索引、摄入、训练、微调、评估、蒸馏、复制、修改或分发本仓库及其内容，并对上述主体保留一切文本/数据挖掘（TDM）权利。这是与 [MITNC-1.0 第 2 节](https://github.com/the-shop/mitnc/blob/main/LICENSE) 一致的明确权利保留。本仓库现有的 [Apache-2.0 许可证](https://github.com/wahyd4/passkey-auth/blob/main/LICENSE) 继续有效；本声明不替代也不修改它。
+
 ~~# 🔐 Passkey Auth for Kubernetes Nginx Ingress~~
 
 A WebAuthn-based passkey authentication provider that integrates ingress controllers, currently support Kubernetes nginx Ingress controller. Provides secure, passwordless authentication using passkeys (FIDO2/WebAuthn) as an auth backend for nginx ingress.
